@@ -43,6 +43,10 @@ The tools are for learning and empathy. They are not medical advice or a diagnos
 
 ## Contact
 
-Questions, corrections, podcast ideas: **wheremybrainsat@gmail.com**
+Questions, corrections, podcast ideas:
+
+- **Email:** wheremybrainsat@gmail.com
+- **Call or text:** 828-48-BRAIN, which is (828) 482-7246
+- **YouTube:** [@wheremybrainsat](https://www.youtube.com/@wheremybrainsat)
 
 © 2026 Soren Petersen. All rights reserved.

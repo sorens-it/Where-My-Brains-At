@@ -131,7 +131,12 @@
   .fact strong{display:block; font-family:"Fraunces", Georgia, serif; font-size:1.35rem; color:var(--accent)}
 
   .contact{text-align:center}
-  .contact .btn{margin-top:10px}
+  .ways{display:grid; grid-template-columns:repeat(auto-fit, minmax(230px,1fr)); gap:16px; max-width:880px; margin:28px auto 0}
+  .way{display:flex; flex-direction:column; gap:4px; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:22px 18px; text-decoration:none; color:var(--ink)}
+  .way:hover{border-color:var(--accent)}
+  .way-label{text-transform:uppercase; letter-spacing:.12em; font-size:.78rem; font-weight:700; color:var(--ink-2)}
+  .way-value{font-family:"Fraunces", Georgia, serif; font-size:1.2rem; color:var(--accent); overflow-wrap:anywhere}
+  .way-sub{font-size:.9rem; color:var(--ink-2)}
   footer{border-top:1px solid var(--line); padding:28px 0; font-size:.9em; color:var(--ink-2)}
   footer .wrap{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap}
   footer a{color:var(--ink-2)}
@@ -255,7 +260,10 @@
         <div>
           <span class="badge">Coming soon</span>
           <p>Real talk about brain injury, AuDHD, parenting, and building a life that fits the brain you have now. The first episodes are in the works.</p>
-          <a class="btn ghost" href="#contact">Tell me when it launches</a>
+          <div class="cta" style="margin-top:6px">
+            <a class="btn primary" href="https://www.youtube.com/@wheremybrainsat" target="_blank" rel="noopener">Subscribe on YouTube</a>
+            <a class="btn ghost" href="#contact">Tell me when it launches</a>
+          </div>
         </div>
       </div>
     </div>
@@ -310,14 +318,24 @@
       <div class="kicker">Contact</div>
       <h2>Say hi</h2>
       <p class="intro" style="margin:0 auto">Questions, corrections, podcast ideas, or you just want to know when the book is out.</p>
-      <a class="btn primary" href="mailto:wheremybrainsat@gmail.com?subject=Hi%20from%20the%20website">wheremybrainsat@gmail.com</a>
+      <div class="ways">
+        <a class="way" href="mailto:wheremybrainsat@gmail.com?subject=Hi%20from%20the%20website">
+          <span class="way-label">Email</span><span class="way-value">wheremybrainsat@gmail.com</span>
+        </a>
+        <a class="way" href="tel:+18284827246">
+          <span class="way-label">Call or text</span><span class="way-value">828-48-BRAIN</span><span class="way-sub">(828) 482-7246</span>
+        </a>
+        <a class="way" href="https://www.youtube.com/@wheremybrainsat" target="_blank" rel="noopener">
+          <span class="way-label">YouTube</span><span class="way-value">@wheremybrainsat</span>
+        </a>
+      </div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Soren Petersen · Where My Brain's At</span>
+    <span>© <span id="yr">2026</span> Soren Petersen · Where My Brain's At · <a href="https://www.youtube.com/@wheremybrainsat" target="_blank" rel="noopener">YouTube</a> · <a href="tel:+18284827246">828-48-BRAIN</a></span>
     <span>Not medical advice. In a crisis in the U.S., call or text <a href="tel:988">988</a>.</span>
   </div>
 </footer>
